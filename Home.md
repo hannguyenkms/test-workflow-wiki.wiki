@@ -1,7 +1,7 @@
 # Home Component
 | Env  | Release/Branch | Deployment Date | Deployment Status | Workflow Run |
 |------|----------------|-----------------|-------------------|--------------|
-|`dev`||||||
+| `dev` | `main` | 2025-07-28 01:49:14 | ✅ Success | [Workflow URL](https://github.com/hannguyenkms/test-workflow-wiki/actions/runs/16558113392) |
 |`prod`||||||
 # Home Component Infra
 | Env  | Release/Branch | Deployment Date | Deployment Status | Workflow Run |
